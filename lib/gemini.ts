@@ -1,7 +1,7 @@
 import axios from 'axios';
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY || 'AIzaSyDo7CTbB0ru69A5Rk101H2C06q-5XXJdfE';
-const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY; 
+const GEMINI_API_URL = process.env.GEMINI_API_URL;
 
 export interface GeminiContent {
   parts: {
